@@ -8,7 +8,6 @@
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=joshika-0806&label=Profile%20Views&color=0e75b6&style=flat)
 
 </div>
 
@@ -126,16 +125,7 @@ I believe in learning through **building, experimenting, debugging, and continuo
       srcset="https://raw.githubusercontent.com/joshika-0806/joshika-0806/output/github-snake-dark.svg"
     />
 
-    <source 
-      media="(prefers-color-scheme: light)" 
-      srcset="https://raw.githubusercontent.com/joshika-0806/joshika-0806/output/github-snake.svg"
-    />
-
-    <img 
-      alt="GitHub Contribution Snake" 
-      src="https://raw.githubusercontent.com/joshika-0806/joshika-0806/output/github-snake.svg" 
-      width="100%"
-    />
+    
   </picture>
 
   <br/><br/>
