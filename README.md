@@ -30,65 +30,101 @@ I believe in learning through **building, experimenting, debugging, and continuo
 
 ### ▹ 💻 Languages & Core
 
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=white)
-
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### ▹ 🤖 AI / Data Science & Machine Learning
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-000000?style=flat-square&logo=scikitlearn&logoColor=white)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-000000?style=flat-square&logo=pytorch&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-000000?style=flat-square&logo=spacy&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-000000?style=flat-square&logo=openai&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-6C63FF?style=for-the-badge&logo=pytorch&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-4B8BBE?style=for-the-badge&logo=spacy&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-000000?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-000000?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=white)
-![spaCy](https://img.shields.io/badge/spaCy-000000?style=flat-square&logo=spacy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
 
-![NumPy](https://img.shields.io/badge/NumPy-000000?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-000000?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-000000?style=flat-square&logo=matplotlib&logoColor=white)
-
----
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
 
 ### ▹ 🌐 Full-Stack Development
 
-![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-000000?style=flat-square&logo=fastapi&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-000000?style=flat-square&logo=axios&logoColor=white)
-
----
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
 
 ### ▹ 🌐 Networking & Systems
 
-![Networking](https://img.shields.io/badge/Networking-000000?style=flat-square&logo=cisco&logoColor=white)
-![IP Addressing](https://img.shields.io/badge/IP_Addressing-000000?style=flat-square&logo=internet&logoColor=white)
-![Ports](https://img.shields.io/badge/Ports-000000?style=flat-square&logo=linux&logoColor=white)
-![Subnetting](https://img.shields.io/badge/Subnetting-000000?style=flat-square&logo=cisco&logoColor=white)
-![OSI Model](https://img.shields.io/badge/OSI_Model-000000?style=flat-square&logo=networkx&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_Basics-000000?style=flat-square&logo=linux&logoColor=white)
-
----
+![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white)
+![IP Addressing](https://img.shields.io/badge/IP_Addressing-2563EB?style=for-the-badge&logo=internet&logoColor=white)
+![Ports](https://img.shields.io/badge/Ports-6366F1?style=for-the-badge&logo=linux&logoColor=white)
+![Subnetting](https://img.shields.io/badge/Subnetting-7C3AED?style=for-the-badge&logo=cisco&logoColor=white)
+![OSI Model](https://img.shields.io/badge/OSI_Model-9333EA?style=for-the-badge&logo=networkx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ### ▹ 🔧 Tools & Version Control
 
-![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
 ## 💡 What I Build
 
-```text
-🤖 AI & Machine Learning Applications
-🧠 NLP & LLM-powered Solutions
-📊 Data-driven Applications
-🌐 Full-Stack Web Applications
-🔌 REST API-based Systems
-🧪 Machine Learning & Deep Learning Projects
+- 🤖 AI & Machine Learning Applications
+- 🧠 NLP & LLM-powered Solutions
+- 📊 Data-driven Applications
+- 🌐 Full-Stack Web Applications
+- 🔌 REST API-based Systems
+- 🧪 Machine Learning & Deep Learning Projects
+
+---
+
+## 📌 Areas of Interest
+
+**Artificial Intelligence** • **Machine Learning** • **Deep Learning**  
+**NLP** • **LLMs** • **Python Development**  
+**Full-Stack Development** • **Data Science**  
+**Networking** • **AI Applications**
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=joshika-0806&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshika-0806&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+
+</div>
+
+---
+
+## 🔗 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/joshika-0806">
+<img src="https://img.shields.io/badge/GitHub-joshika--0806-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Joshika%20S-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Learn • Build • Experiment • Create
+
+</div>
