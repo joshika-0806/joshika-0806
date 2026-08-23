@@ -100,6 +100,39 @@ I believe in learning through **building, experimenting, debugging, and continuo
 
 <br/><br/>
 
+<!-- 📊 GitHub Activity Graph -->
+
+<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+  <img 
+    src="https://github-readme-activity-graph.vercel.app/graph?username=joshika-0806&bg_color=0d1117&color=c9d1d9&line=00eb3c&point=eb1818&title_color=58a6ff&hide_border=true"
+    alt="GitHub Activity Graph"
+    width="100%"
+  />
+</a>
+
+<br/><br/>
+
+<!-- 🐍 GitHub Contribution Snake -->
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/joshika-0806/joshika-0806/output/github-snake-dark.svg"
+  />
+
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/joshika-0806/joshika-0806/output/github-snake.svg"
+  />
+
+  <img
+    src="https://raw.githubusercontent.com/joshika-0806/joshika-0806/output/github-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</picture>
+
+</div>
 
 
 ---
