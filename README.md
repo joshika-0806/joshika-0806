@@ -100,17 +100,7 @@ I believe in learning through **building, experimenting, debugging, and continuo
 
 <br/><br/>
 
-<!-- 📊 GitHub Activity Graph -->
 
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-  <img 
-    src="https://github-readme-activity-graph.vercel.app/graph?username=joshika-0806&bg_color=0d1117&color=c9d1d9&line=00eb3c&point=eb1818&title_color=58a6ff&hide_border=true"
-    alt="GitHub Activity Graph"
-    width="100%"
-  />
-</a>
-
-<br/><br/>
 
 </div>
 
