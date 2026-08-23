@@ -82,19 +82,9 @@ I believe in learning through **building, experimenting, debugging, and continuo
 - 🌐 Full-Stack Web Applications
 - 🔌 REST API-based Systems
 - 🧪 Machine Learning & Deep Learning Projects
+  
 
 ---
-
-## 📌 Areas of Interest
-
-**Artificial Intelligence** • **Machine Learning** • **Deep Learning**  
-**NLP** • **LLMs** • **Python Development**  
-**Full-Stack Development** • **Data Science**  
-**Networking** • **AI Applications**
-
----
-
-## 📈 GitHub Activity
 
 ## 📈 GitHub Activity
 
