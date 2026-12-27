@@ -172,7 +172,7 @@ I am a **B.Tech Artificial Intelligence and Data Science** student focused on tu
 
 - **GitHub:** [github.com/joshika-0806](https://github.com/joshika-0806)
 - **LinkedIn:** [linkedin.com/in/joshika-s-a56b282a3](https://www.linkedin.com/in/joshika-s-a56b282a3/)
-- **Email:** `joshika.s.contact@example.com` *(replace with your preferred contact email)*
+- **Email:** `joshikasuresh79@gmail.com`
 
 ---
 
