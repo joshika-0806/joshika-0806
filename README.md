@@ -1,7 +1,10 @@
+## GitHub Statistics
+
 <div align="center">
 
-  <!-- Replace assets/banner.svg with your exported 1280x360 dark-navy AI banner -->
-  <img src="https://raw.githubusercontent.com/joshika-0806/joshika-0806/main/assets/banner.svg" alt="Joshika S — AI/ML Engineer Aspirant Banner" width="100%" />
+<img src="https://streak-stats.demolab.com?user=joshika-0806&theme=tokyonight&hide_border=true&background=0B1220&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF" alt="GitHub Streak" width="80%" />
+
+</div>
 
   <h1>Joshika S</h1>
   <p><strong>AI/ML Engineer Aspirant | Python Developer | Full-Stack Developer</strong></p>
