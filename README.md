@@ -1,14 +1,12 @@
 <div align="center">
 
-<!-- Make sure you uploaded banner-ai-ml.png to the root of joshika-0806/joshika-0806 -->
+<!-- Only keep this line once banner-ai-ml.png is uploaded to the same folder as README.md -->
 <img src="./banner-ai-ml.png" alt="Joshika S — AI/ML Engineer | Python Developer" width="100%" />
 
 # Joshika S
-**AI/ML Engineer | Python Developer**
+**AI/ML Engineer  |  Python Developer**
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=00E5FF¢er=true&vCenter=true&repeat=true&width=720&lines=Applied+Machine+Learning+%26+NLP;LLM+Workflows+%26+Retrieval+Systems;FastAPI+Backends+%26+React+Interfaces;Cloud-Ready+Python+Engineering" alt="Typing introduction" />
-</a>
+`Applied Machine Learning & NLP`  •  `LLM & RAG Workflows`  •  `FastAPI + React`  •  `AWS / Azure`
 
 <br />
 
@@ -46,8 +44,6 @@ B.Tech **Artificial Intelligence and Data Science** student building practical M
 
 ## Featured Projects
 
-> Verify exact dependencies, entrypoints, and branch status inside each repository before sharing with interviewers.
-
 | Repository | Summary | Status |
 | :--- | :--- | :--- |
 | **[Careerpilot-AI](https://github.com/joshika-0806/Careerpilot-AI)** | Resume and career analysis application combining web UI and AI-assisted evaluation workflows. | Source repo |
@@ -57,23 +53,11 @@ B.Tech **Artificial Intelligence and Data Science** student building practical M
 
 ---
 
-## GitHub Statistics & Activity
+## GitHub Activity
 
 <div align="center">
 
-<!-- Reliable streak widget -->
-<img src="https://streak-stats.demolab.com?user=joshika-0806&theme=tokyonight&hide_border=true&background=070C18&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF" alt="GitHub Streak Stats" width="76%" />
-
-<br /><br />
-
-<!-- GitHub Stats & Top Languages (remove either line if rate-limited on Vercel) -->
-<img src="https://github-readme-stats.vercel.app/api?username=joshika-0806&show_icons=true&theme=tokyonight&hide_border=true&bg_color=070C18&title_color=00E5FF&icon_color=8B5CF6&ring_color=00E5FF" alt="GitHub Stats" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshika-0806&layout=compact&theme=tokyonight&hide_border=true&bg_color=070C18&title_color=00E5FF&langs_count=6" alt="Most Used Languages" width="49%" />
-
-<br /><br />
-
-<!-- Contribution Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=joshika-0806&bg_color=070C18&color=94A3B8&line=00E5FF&point=8B5CF6&area=true&area_color=00E5FF&hide_border=true" alt="Contribution Activity Graph" width="100%" />
+<img src="https://streak-stats.demolab.com?user=joshika-0806&theme=tokyonight&hide_border=true&background=070C18&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF" alt="GitHub Streak Stats" width="80%" />
 
 </div>
 
