@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Upload the generated banner to joshika-0806/joshika-0806/banner-ai-ml.png -->
+<!-- Make sure you uploaded banner-ai-ml.png to the root of joshika-0806/joshika-0806 -->
 <img src="./banner-ai-ml.png" alt="Joshika S — AI/ML Engineer | Python Developer" width="100%" />
 
 # Joshika S
@@ -61,12 +61,12 @@ B.Tech **Artificial Intelligence and Data Science** student building practical M
 
 <div align="center">
 
-<!-- Reliable streak widget (verified rendering in your earlier capture) -->
+<!-- Reliable streak widget -->
 <img src="https://streak-stats.demolab.com?user=joshika-0806&theme=tokyonight&hide_border=true&background=070C18&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF" alt="GitHub Streak Stats" width="76%" />
 
 <br /><br />
 
-<!-- Optional GitHub Stats & Top Languages (remove if your public instance returns rate-limit errors) -->
+<!-- GitHub Stats & Top Languages (remove either line if rate-limited on Vercel) -->
 <img src="https://github-readme-stats.vercel.app/api?username=joshika-0806&show_icons=true&theme=tokyonight&hide_border=true&bg_color=070C18&title_color=00E5FF&icon_color=8B5CF6&ring_color=00E5FF" alt="GitHub Stats" width="49%" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshika-0806&layout=compact&theme=tokyonight&hide_border=true&bg_color=070C18&title_color=00E5FF&langs_count=6" alt="Most Used Languages" width="49%" />
 
@@ -84,3 +84,9 @@ B.Tech **Artificial Intelligence and Data Science** student building practical M
 - **GitHub:** [github.com/joshika-0806](https://github.com/joshika-0806)
 - **LinkedIn:** [linkedin.com/in/joshika-s-a56b282a3](https://www.linkedin.com/in/joshika-s-a56b282a3/)
 - **Email:** `joshika.s.contact@example.com`
+
+---
+
+<div align="center">
+  <sub><strong>Learn</strong>  |  <strong>Build</strong>  |  <strong>Innovate</strong> — Joshika S</sub>
+</div>
