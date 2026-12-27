@@ -1,76 +1,116 @@
 <div align="center">
 
-<!-- Only keep this line once banner-ai-ml.png is uploaded to the same folder as README.md -->
-<img src="./banner-ai-ml.png" alt="Joshika S — AI/ML Engineer | Python Developer" width="100%" />
+# 👋 Hi, I'm Joshika Suresh
 
-# Joshika S
-**AI/ML Engineer  |  Python Developer**
+### 🤖 AI/ML Engineer Aspirant | Python Developer | Full-Stack Developer
 
-`Applied Machine Learning & NLP`  •  `LLM & RAG Workflows`  •  `FastAPI + React`  •  `AWS / Azure`
+**Building intelligent applications with AI, Machine Learning, NLP, LLMs & Full-Stack Development**
 
-<br />
+<br>
 
-<a href="https://github.com/joshika-0806">
-  <img src="https://img.shields.io/badge/GitHub-joshika--0806-070C18?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/joshika-s-a56b282a3/">
-  <img src="https://img.shields.io/badge/LinkedIn-Joshika%20S-070C18?style=for-the-badge&logo=linkedin&logoColor=A78BFA" alt="LinkedIn" />
-</a>
-<a href="mailto:joshika.s.contact@example.com">
-  <img src="https://img.shields.io/badge/Email-Contact-070C18?style=for-the-badge&logo=gmail&logoColor=00E5FF" alt="Email" />
-</a>
 
 </div>
 
 ---
 
-## About Me
+## 🚀 About Me
 
-B.Tech **Artificial Intelligence and Data Science** student building practical ML systems, NLP pipelines, and full-stack Python applications. Focused on clean data preprocessing, reproducible model evaluation, and shipping usable interfaces over raw notebooks.
+I’m passionate about **Artificial Intelligence, Machine Learning, and Software Development**, with a strong interest in building practical and intelligent applications.
 
----
+I enjoy transforming ideas into real-world solutions by combining **Machine Learning, Deep Learning, NLP, LLMs, Python, and Full-Stack Development**.
 
-## Technical Skills
+My technical foundation covers **AI/ML development, web technologies, backend APIs, data science, databases, and networking fundamentals**.
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-0B1324?style=flat-square&logo=python&logoColor=00E5FF) ![Java](https://img.shields.io/badge/Java-0B1324?style=flat-square&logo=openjdk&logoColor=A78BFA) ![SQL](https://img.shields.io/badge/SQL-0B1324?style=flat-square&logo=postgresql&logoColor=00E5FF) |
-| **ML & Data** | ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-0B1324?style=flat-square&logo=scikitlearn&logoColor=00E5FF) ![Pandas](https://img.shields.io/badge/Pandas-0B1324?style=flat-square&logo=pandas&logoColor=A78BFA) ![NumPy](https://img.shields.io/badge/NumPy-0B1324?style=flat-square&logo=numpy&logoColor=00E5FF) |
-| **NLP & LLMs** | ![NLP](https://img.shields.io/badge/NLP-0B1324?style=flat-square&logo=python&logoColor=A78BFA) ![spaCy](https://img.shields.io/badge/spaCy-0B1324?style=flat-square&logo=spacy&logoColor=00E5FF) ![RAG](https://img.shields.io/badge/LLM%20%2F%20RAG-0B1324?style=flat-square&logo=fastapi&logoColor=A78BFA) |
-| **Web & APIs** | ![React](https://img.shields.io/badge/React-0B1324?style=flat-square&logo=react&logoColor=00E5FF) ![FastAPI](https://img.shields.io/badge/FastAPI-0B1324?style=flat-square&logo=fastapi&logoColor=00E5FF) |
-| **Cloud & OS** | ![AWS](https://img.shields.io/badge/AWS-0B1324?style=flat-square&logo=amazonaws&logoColor=00E5FF) ![Azure](https://img.shields.io/badge/Azure-0B1324?style=flat-square&logo=microsoftazure&logoColor=A78BFA) ![Linux](https://img.shields.io/badge/Linux-0B1324?style=flat-square&logo=linux&logoColor=00E5FF) ![Git](https://img.shields.io/badge/Git-0B1324?style=flat-square&logo=git&logoColor=A78BFA) |
+I believe in learning through **building, experimenting, debugging, and continuously improving**.
 
 ---
 
-## Featured Projects
+## 🛠️ Skills & Tools
 
-| Repository | Summary | Status |
-| :--- | :--- | :--- |
-| **[Careerpilot-AI](https://github.com/joshika-0806/Careerpilot-AI)** | Resume and career analysis application combining web UI and AI-assisted evaluation workflows. | Source repo |
-| **[EduGlow](https://github.com/joshika-0806/EduGlow)** | Educational application focused on structured, interactive learning experiences. | Source repo |
-| **[Agrihackathon](https://github.com/joshika-0806/Agrihackathon)** | Hackathon prototype exploring data-driven decision support for agriculture. | Source repo |
-| **[fake_news_detection_ml_project](https://github.com/joshika-0806/fake_news_detection_ml_project)** | Text classification project for misinformation detection using ML/NLP preprocessing. | Source repo |
+### ▹ 💻 Languages & Core
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### ▹ 🤖 AI / Data Science & Machine Learning
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-6C63FF?style=for-the-badge&logo=pytorch&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-4B8BBE?style=for-the-badge&logo=spacy&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
+
+### ▹ 🌐 Full-Stack Development
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
+
+### ▹ 🌐 Networking & Systems
+
+![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white)
+![IP Addressing](https://img.shields.io/badge/IP_Addressing-2563EB?style=for-the-badge&logo=internet&logoColor=white)
+![Ports](https://img.shields.io/badge/Ports-6366F1?style=for-the-badge&logo=linux&logoColor=white)
+![Subnetting](https://img.shields.io/badge/Subnetting-7C3AED?style=for-the-badge&logo=cisco&logoColor=white)
+![OSI Model](https://img.shields.io/badge/OSI_Model-9333EA?style=for-the-badge&logo=networkx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### ▹ 🔧 Tools & Version Control
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## GitHub Activity
+## 💡 What I Build
+
+- 🤖 AI & Machine Learning Applications
+- 🧠 NLP & LLM-powered Solutions
+- 📊 Data-driven Applications
+- 🌐 Full-Stack Web Applications
+- 🔌 REST API-based Systems
+- 🧪 Machine Learning & Deep Learning Projects
+  
+
+---
+
+## 📈 GitHub Activity
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=joshika-0806&theme=tokyonight&hide_border=true&background=070C18&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF" alt="GitHub Streak Stats" width="80%" />
+<!-- GitHub Streak -->
+
+<img 
+  src="https://github-readme-streak-stats-sigma-nine.vercel.app?user=joshika-0806&theme=github_dark&hide_border=true&ring=00EB3C&dates=00EB0D&fire=EB1818"
+  alt="GitHub Streak"
+  width="100%"
+/>
+
+<br/><br/>
+
+
 
 </div>
 
----
-
-## Connect With Me
-
-- **GitHub:** [github.com/joshika-0806](https://github.com/joshika-0806)
-- **LinkedIn:** [linkedin.com/in/joshika-s-a56b282a3](https://www.linkedin.com/in/joshika-s-a56b282a3/)
-- **Email:** `joshika.s.contact@example.com`
 
 ---
+
+
 
 <div align="center">
-  <sub><strong>Learn</strong>  |  <strong>Build</strong>  |  <strong>Innovate</strong> — Joshika S</sub>
+
+### ✨ Learn • Build • Experiment • Create
+
 </div>
