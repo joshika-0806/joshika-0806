@@ -1,8 +1,4 @@
-## GitHub Statistics
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=joshika-0806&theme=tokyonight&hide_border=true&background=0B1220&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF" alt="GitHub Streak" width="80%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:0D1629,100:00E5FF&height=210§ion=header&text=Joshika%20S&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20Aspirant%20%7C%20Python%20%26%20Full-Stack&descAlignY=58&descSize=18" width="100%" alt="Joshika S Banner" />
 
 </div>
 
